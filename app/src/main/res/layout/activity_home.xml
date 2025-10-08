@@ -1,0 +1,71 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/youngblue"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukan Nama"
+        android:inputType="text"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/phone_number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukan Nomor Telepon"
+        android:inputType="phone"
+        android:layout_below="@id/name"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/save_number_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Simpan Nomor"
+        android:backgroundTint="@color/red"
+        android:layout_below="@id/phone_number"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/emergency_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukan Pesan Emergency"
+        android:layout_below="@id/save_number_button"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/call_and_send_button"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:backgroundTint="@color/red"
+        android:background="@drawable/button_circle"
+        android:text="Kirim dan Telpon"
+        android:layout_below="@id/emergency_message"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/textViewListHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="List dari nomor yang disimpan"
+        android:layout_below="@id/call_and_send_button"
+        android:textColor="@color/red"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewPhoneNumbers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textViewListHeader"
+        android:layout_marginTop="8dp"/>
+</RelativeLayout>

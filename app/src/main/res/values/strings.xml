@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">EmerGuard</string>
+    <string name="nav_open">navigation open</string>
+    <string name="nav_close">navigation close</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="Gempa">1.Kenali risiko gempa bumi di daerah Anda. Anda dapat mengetahui informasi ini dari Badan Meteorologi Klimatologi dan Geofisika (BMKG).\n
+\n2.Periksa struktur bangunan Anda. Pastikan bangunan Anda tahan gempa. Jika tidak, perbaiki atau renovasi bangunan Anda.\n
+\n3.Jika Anda berada di dalam bangunan, berlindunglah di bawah meja atau bangku yang kokoh.\n
+\n4.Jika Anda berada di luar bangunan, segera menjauh dari bangunan, pohon, dan kabel listrik.\n
+\n5.Jangan berlarian atau panik.\n
+\n6.Jika Anda berada di dalam mobil, berhentilah di tempat yang aman dan jauh dari bangunan.\n
+\n7.Jika Anda berada di dalam bangunan, keluarlah dengan tertib.\n
+\n8.Jangan menggunakan lift, gunakan tangga.\n
+\n9.Periksa apakah ada yang terluka. Jika ada, lakukan pertolongan pertama.</string>
+
+    <string name="chokingHazard">1.Berdiri di belakang korban dan lingkarkan lengan Anda di pinggang mereka.\n
+\n2.Buat kepalan tangan dan letakkan tepat di atas pusar korban.\n
+\n3.Pegang kepalan tangan dengan tangan lain dan dorong ke dalam dan ke atas dengan gerakan cepat.\n
+
+\n4.Jika korban adalah bayi, duduk dan letakkan bayi tengkurap di pangkuan Anda, kepala lebih rendah dari tubuh.\n
+\n5.Gunakan bagian belakang tangan Anda untuk memberikan hingga lima pukulan di antara tulang belikat bayi.\n
+
+\n6.Jika tersedak tidak terselesaikan dengan manuver Heimlich, berikan lima pukulan di punggung antara tulang belikat, lalu lanjutkan dengan lima tekanan manuver Heimlich.\n
+\n7.Ulangi proses ini sampai benda penyumbat terlepas.\n
+\n8Jangan mencoba mengeluarkan benda dengan jari Anda, karena ini bisa mendorong benda lebih dalam.\n
+    </string>
+
+    <string name="Kebakaran">1.Segera aktifkan alarm kebakaran jika tersedia.\n
+\n2.Kenali dan latih rute evakuasi darurat. Pastikan setiap anggota keluarga atau rekan kerja mengetahui rute ini.\n
+\n3.Jika ada asap, merangkaklah di bawah asap untuk menghindari inhalasi.\n
+\n4.Selalu gunakan tangga darurat saat evakuasi, bukan lift.\n
+\n5.Tutup pintu dan gunakan kain basah untuk menutup celah di bawah pintu agar asap tidak masuk.\n
+\n6.Jika mungkin, beritahu pemadam kebakaran tentang lokasi Anda melalui telepon atau dengan memberi tanda di jendela.\n
+\n7.Ingat prinsip "Stop, Drop, and Roll" Hentikan semua gerakan, jatuhkan diri ke lantai, dan gulung-gulungkan tubuh Anda untuk memadamkan api.\n
+\n8.Gunakan alat pemadam api hanya jika Anda terlatih dan api masih kecil dan terkendali.\n
+\n9.Ingat prinsip PASS Tarik pin, Arahkan ke dasar api, Semprotkan secara berkelanjutan, Sapu semprotan ke sisi api.\n
+    </string>
+
+    <string name="Banjir">1.Siapkan kit darurat yang berisi makanan dan air bersih, obat-obatan, senter, radio bertenaga baterai, perlengkapan pertolongan pertama, dan dokumen penting dalam kemasan kedap air.\n
+\n2.Amankan barang-barang berharga dan dokumen penting di tempat yang tinggi dan aman.\n
+\n3.Ikuti perkembangan cuaca dan peringatan dari otoritas setempat.\n
+\n4.Jika ada peringatan evakuasi, lakukan segera. Jangan menunggu banjir datang.\n
+\n5.Jangan mencoba untuk melintasi banjir, baik dengan berjalan kaki atau kendaraan, karena arus bisa lebih kuat dari yang terlihat.\n
+\n6.Hindari kontak dengan air banjir, karena bisa terkontaminasi limbah atau bahan kimia.\n
+    </string>
+
+    <string name="Topan">\n1.Periksa dan perkuat struktur rumah, termasuk atap, jendela, dan pintu.
+\n2.Siapkan kit darurat yang berisi makanan, air, obat-obatan, senter, baterai tambahan, radio bertenaga baterai, dan perlengkapan pertolongan pertama.\n
+\n3.Amankan barang-barang di luar rumah yang bisa terbawa angin, seperti perabotan taman.\n
+\n4.Pantau informasi cuaca dan peringatan dari otoritas setempat.\n
+\n5.Jika dianjurkan untuk evakuasi, lakukan segera. Jangan menunggu sampai terlambat.\n
+\n6.Tinggal di dalam rumah dan jauhi jendela. Temukan ruangan teraman di rumah, seperti kamar mandi atau ruangan tanpa jendela.\n
+\n7.Jangan keluar rumah sampai otoritas setempat mengumumkan bahwa topan telah berlalu sepenuhnya.\n
+\n8.Hati-hati dengan puing dan kabel listrik yang jatuh.\n
+\n9.Bekerjasamalah dengan tetangga dan komunitas untuk bantuan dan dukungan bersama.\n
+    </string>
+
+    <string name="Terorisme">1.Selalu waspada terhadap lingkungan Anda, terutama di tempat umum dan acara besar.\n
+\n2.Jika aman untuk melakukannya, segera kabur dari area serangan. Gunakan rute yang paling tidak terpapar dan hindari area terbuka.\n
+\n3.Jika tidak bisa kabur, cari tempat persembunyian yang aman. Matikan lampu dan suara ponsel, dan tetap diam.\n
+\n4.Sebagai pilihan terakhir, jika Anda harus melindungi diri, gunakan apa pun yang tersedia sebagai senjata untuk melawan pelaku.\n
+\n5.Jika petugas keamanan datang angkat tangan dan jauhkan dari saku atau jaket untuk menunjukkan bahwa Anda tidak membawa senjata.\n
+\n6.Ikuti instruksi mereka dengan tepat dan jelas.\n
+\n7.Situasi seperti ini bisa sangat traumatis. Jangan ragu untuk mencari dukungan psikologis jika Anda merasa terbebani secara emosional.\n
+    </string>
+    
+    <string name="Gunung_Meletus">
+1.Kenali tanda-tanda awal aktivitas vulkanik. Ini mungkin termasuk gempa kecil, peningkatan emisi gas, dan perubahan pada bentuk gunung.\n
+\n2.Siapkan kit darurat yang berisi masker debu, kacamata pelindung, makanan, air, obat-obatan, senter, dan perlengkapan pertolongan pertama.\n
+\n3.Buat rencana evakuasi dan pastikan semua anggota keluarga atau rekan kerja mengetahui rencana tersebut.\n
+\n4.Jika ada peringatan evakuasi, lakukan segera. Jangan menunda karena letusan bisa terjadi tiba-tiba.\n
+\n5.Jika Anda berada di luar, gunakan masker debu dan kacamata pelindung untuk melindungi dari abu vulkanik.\n
+\n6.Jauhi daerah aliran lahar dan sungai yang bisa menjadi jalur aliran lahar.\n
+\n7.Tetap di dalam ruangan jika mungkin, tutup jendela dan pintu untuk mencegah masuknya abu.\n
+\n8.Jangan minum air yang terkontaminasi abu vulkanik.\n
+\n9.Jaga kesehatan pernapasan dan waspadai penyakit yang mungkin muncul akibat inhalasi abu.\n
+    </string>
+
+    <string name="Tsunami">
+1.Kenali tanda-tanda alam yang menunjukkan datangnya tsunami, seperti gempa bumi kuat di laut atau perubahan mendadak pada tingkat air laut.\n
+    \n2.Buat rencana evakuasi dan pastikan semua anggota keluarga atau rekan kerja mengetahui rencana tersebut, termasuk titik kumpul yang aman.\n
+    \n3.Ikuti informasi dari otoritas setempat melalui radio, televisi, atau internet.\n
+    \n4.Jika ada peringatan evakuasi, lakukan segera. Pergilah ke tempat yang lebih tinggi dan jauh dari pantai.\n
+    \n5.Jangan tinggal di dekat pantai. Tsunami bisa datang dalam beberapa gelombang dan gelombang kedua atau ketiga seringkali lebih besar.\n
+    \n6.Jangan mencoba untuk menyaksikan gelombang tsunami dari pantai.\n
+    \n7.Jika Anda terjebak dan tidak bisa evakuasi, cari tempat yang tinggi dan kuat, seperti lantai atas bangunan yang kokoh.\n
+    \n8.Jika Anda berada di air, berusaha untuk menggenggam sesuatu yang mengapung.\n
+    </string>
+
+</resources>
